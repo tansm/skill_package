@@ -1,0 +1,9 @@
+{
+  "resources": {
+    "includes": [
+      { "pattern": "\\QMETA-INF/native-image/reflect-config.json\\E" },
+      { "pattern": "\\QMETA-INF/native-image/resource-config.json\\E" }
+    ]
+  },
+  "bundles": []
+}
